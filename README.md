@@ -1,8 +1,12 @@
 # AtliQ-Hospitality-Project
 AtliQ Hospitality Domain – Power BI Analytics Dashboard (Live Link interact with Dashboard : https://app.powerbi.com/view?r=eyJrIjoiOGRjMDNhZjctZDFhMy00ZmE4LWFhNzItZDc2YWNiNjQ4NjZkIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9 
 
+🏨 AtliQ Hospitality Domain – Power BI Analytics Dashboard
+
 This project showcases a full end-to-end Business Intelligence solution built using Power BI, designed to analyze the performance of a hospitality business across multiple dimensions such as revenue, occupancy, cancellations, room classes, cities, properties, and booking platforms.
-Project Overview
+
+
+📊 Project Overview
 
 The hospitality domain dashboard provides insights into:
 
@@ -20,7 +24,9 @@ Booking platform contribution
 
 Weekly trends in occupancy and ratings
 
-The report is fully interactive and designed with slicers for deep-dive analysis.Dataset
+The report is fully interactive and designed with slicers for deep-dive analysis.
+
+🗂️ Dataset
 
 The dataset includes:
 
@@ -67,14 +73,4 @@ Time intelligence functions
 
 Dashboard design best practices
 
-KPI cards, bar charts, line charts, donut charts, interactive slicer This project demonstrates strong capabilities in:
-
-Data modeling
-
-DAX
-
-Power BI dashboard design
-
-Business analysis in the hospitality industry
-
-It highlights end-to-end BI development—from raw data to insights.
+KPI cards, bar charts, line charts, donut charts, interactive slicers
